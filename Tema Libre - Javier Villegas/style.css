@@ -1,0 +1,157 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to bottom, #0b0c10, #1f2833);
+  color: #f3f3f3;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #0b132b;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  padding: 1rem;
+}
+
+#logo {
+  width: 70px;
+  height: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #66fcf1;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #45a29e;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 70vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(40, 1, 90, 0.6)),
+              url('fondo_mkoi.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 90px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  color: #66fcf1;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #c5c6c7;
+}
+
+/* ===== MAIN ===== */
+main {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+main h2 {
+  color: #66fcf1;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  border-bottom: 2px solid #66fcf1;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+/* ===== JUGADORES ===== */
+.player {
+  background-color: #1f2833;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  margin: 2rem auto;
+  max-width: 900px;
+  padding: 1rem;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.player:hover {
+  transform: translateY(-5px);
+  background-color: #222f3e;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.imgArt {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 10px;
+  border: 3px solid #66fcf1;
+}
+
+h3 {
+  color: #45a29e;
+  font-size: 1.3rem;
+}
+
+p {
+  color: #d1d1d1;
+  width: 90%;
+  font-size: 1rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: linear-gradient(90deg, #001f24, #29017d);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #c5c6c7;
+  border-top: 2px solid #66fcf1;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 700px) {
+  article {
+    flex-direction: row;
+    justify-content: center;
+    text-align: left;
+  }
+
+  .imgArt {
+    width: 45%;
+  }
+
+  article div {
+    width: 45%;
+  }
+}
